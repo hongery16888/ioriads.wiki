@@ -18,6 +18,8 @@
 
       public class ConfigApplication extends AdsApplication{}
 
+并添加对应该位置广告ID
+
 === 4、Loading页面继承AdsBoxActivity
 
 作用为：获取FB的Applink
@@ -44,5 +46,13 @@
 
     implementation 'com.xdandroid:hellodaemon:+'
 
+=== 7、在Manifest添加FB_Id的配置与Admob_Id
 
+    <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="@string/g_app_id" />
+
+    <meta-data
+            android:name="com.facebook.sdk.ApplicationId"
+            android:value="@string/facebook_app_id" />
 
