@@ -1,0 +1,40 @@
+1、项目级build.gradle
+
+    allprojects {
+        repositories {
+            maven { url "https://raw.githubusercontent.com/hongery16888/ioriads/master" }
+        }
+    }
+
+2、App级build.gradle
+
+    dependencies｛
+       implementation 'magichua.lib:aar:1.0.7'
+    ｝
+
+3、创建ConfigApplication（可以随便取）并继承AdsApplication
+
+      public class ConfigApplication extends AdsApplication{}
+
+4、Loading页面继承AdsBoxActivity
+
+作用为：获取FB的Applink
+
+如果有需要权限申请，可在ConfigApplication中加入权限，并在manifest里面加相应的权限
+
+5、在任何地方调用AdsUtils.checkEnter()方法，可以启动广告，中间不需要任何权限等设置
+
+    AdsUtils.checkEnter()
+
+6、包中引用第三方库
+
+    implementation 'com.google.code.gson:gson:2.8.5'
+
+    implementation 'com.facebook.android:facebook-android-sdk:4.42.0'
+    implementation 'com.google.android.gms:play-services-ads:15.0.1'
+    implementation 'com.facebook.android:audience-network-sdk:5.3.2'
+
+    implementation 'com.xdandroid:hellodaemon:+'
+
+
+
