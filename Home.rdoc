@@ -1,4 +1,4 @@
-1、项目级build.gradle
+=== 1、项目级build.gradle
 
     allprojects {
         repositories {
@@ -6,27 +6,35 @@
         }
     }
 
-2、App级build.gradle
+=== 2、App级build.gradle
 
     dependencies｛
        implementation 'magichua.lib:aar:1.0.7'
     ｝
 
-3、创建ConfigApplication（可以随便取）并继承AdsApplication
+=== 3、创建ConfigApplication
+
+此名可以随便取并继承AdsApplication
 
       public class ConfigApplication extends AdsApplication{}
 
-4、Loading页面继承AdsBoxActivity
+=== 4、Loading页面继承AdsBoxActivity
 
 作用为：获取FB的Applink
 
 如果有需要权限申请，可在ConfigApplication中加入权限，并在manifest里面加相应的权限
 
-5、在任何地方调用AdsUtils.checkEnter()方法，可以启动广告，中间不需要任何权限等设置
+=== 5、在任何地方调用方法
+
+在任何地方调用AdsUtils.checkEnter()方法，可以启动广告，中间不需要任何权限等设置
 
     AdsUtils.checkEnter()
 
-6、包中引用第三方库
+在参数里面包含请求完回调方法
+    onResult(boolean isShow, String errorMsg);  //isShow是否需要显示广告，errorMsg为请求报错
+    onResource(String resource)                 //resource是请求回来的json原句
+
+=== 6、包中引用第三方库
 
     implementation 'com.google.code.gson:gson:2.8.5'
 
