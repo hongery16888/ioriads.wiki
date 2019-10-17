@@ -9,7 +9,7 @@
 === 2、App级build.gradle
 
     dependencies｛
-       implementation 'magichua.lib:aar:1.0.7'
+       implementation 'magichua.lib:aar:1.0.8'
     ｝
 
 === 3、创建ConfigApplication
