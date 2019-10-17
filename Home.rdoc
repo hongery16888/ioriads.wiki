@@ -36,7 +36,7 @@
     onResult(boolean isShow, String errorMsg);  //isShow是否需要显示广告，errorMsg为请求报错
     onResource(String resource)                 //可选方法，resource是请求回来的json原句
 
-=== 6、包中引用第三方库
+=== 6、原包中已引用第三方库（不用添加）
 
     implementation 'com.google.code.gson:gson:2.8.5'
 
