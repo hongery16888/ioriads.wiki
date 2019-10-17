@@ -12,7 +12,7 @@
        implementation 'magichua.lib:aar:1.0.8'
     ｝
 
-=== 3、创建ConfigApplication
+=== 3、创建ConfigApplication（非必须取此名）
 
 此名可以随便取并继承AdsApplication
 
