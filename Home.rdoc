@@ -34,7 +34,7 @@
 
 在参数里面包含请求完回调方法
     onResult(boolean isShow, String errorMsg);  //isShow是否需要显示广告，errorMsg为请求报错
-    onResource(String resource)                 //resource是请求回来的json原句
+    onResource(String resource)                 //可选方法，resource是请求回来的json原句
 
 === 6、包中引用第三方库
 
